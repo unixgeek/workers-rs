@@ -42,6 +42,10 @@ impl Cf {
         self.inner.as_organization().unwrap()
     }
 
+    pub fn client_accept_encoding(&self) -> Option<String> {
+        self.inner.client_accept_encoding().unwrap()
+    }
+
     /// The two-letter country code of origin for the request.
     /// This is the same value as that provided in the CF-IPCountry header, e.g.  `"US"`
     pub fn country(&self) -> Option<String> {

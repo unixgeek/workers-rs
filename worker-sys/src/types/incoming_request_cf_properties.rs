@@ -17,6 +17,9 @@ extern "C" {
     #[wasm_bindgen(method, catch, getter, js_name=asOrganization)]
     pub fn as_organization(this: &IncomingRequestCfProperties) -> Result<Option<String>, JsValue>;
 
+    #[wasm_bindgen(method, catch, getter, js_name=clientAcceptEncoding)]
+    pub fn client_accept_encoding(this: &IncomingRequestCfProperties) -> Result<Option<String>, JsValue>;
+
     #[wasm_bindgen(method, catch, getter)]
     pub fn country(this: &IncomingRequestCfProperties) -> Result<Option<String>, JsValue>;
 
